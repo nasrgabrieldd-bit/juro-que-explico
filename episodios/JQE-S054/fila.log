@@ -1,0 +1,81 @@
+$ python3 pipeline/checa.py episodios/JQE-S054
+OK    expressão segura: antes
+      antes = 2000.0000
+OK    expressão segura: preco_ex
+      preco_ex = 19.0000
+OK    expressão segura: depois_acao
+      depois_acao = 1900.0000
+OK    expressão segura: dinheiro
+      dinheiro = 100.0000
+OK    expressão segura: total_depois
+      total_depois = 2000.0000
+OK    todo número tem cálculo ou fonte
+OK    sem termo proibido 'garantido'
+OK    sem termo proibido 'garantia de lucro'
+OK    sem termo proibido 'recomendo comprar'
+OK    sem termo proibido 'compre agora'
+OK    sem termo proibido 'venda agora'
+OK    sem termo proibido 'invista em'
+OK    sem termo proibido 'fique rico'
+OK    sem termo proibido 'sem risco'
+OK    sem termo proibido 'lucro certo'
+OK    fontes registradas
+OK    termina com a assinatura
+OK    gancho: primeira frase com até 16 palavras (14)
+OK    gancho: cena 1 mostra número, comparação ou conta
+OK    gancho: sem saudação nem introdução
+APROVADO
+
+$ python3 pipeline/narracao.py episodios/JQE-S054/roteiro.json episodios/JQE-S054
+hook 6.06 s
+leo 14.77 s
+conta 12.25 s
+fluxo 12.78 s
+moral 13.45 s
+lista 11.27 s
+cta 5.75 s
+assinatura 1.32 s
+total 81.37 s
+
+$ python3 pipeline/checa.py episodios/JQE-S054
+OK    expressão segura: antes
+      antes = 2000.0000
+OK    expressão segura: preco_ex
+      preco_ex = 19.0000
+OK    expressão segura: depois_acao
+      depois_acao = 1900.0000
+OK    expressão segura: dinheiro
+      dinheiro = 100.0000
+OK    expressão segura: total_depois
+      total_depois = 2000.0000
+OK    todo número tem cálculo ou fonte
+OK    sem termo proibido 'garantido'
+OK    sem termo proibido 'garantia de lucro'
+OK    sem termo proibido 'recomendo comprar'
+OK    sem termo proibido 'compre agora'
+OK    sem termo proibido 'venda agora'
+OK    sem termo proibido 'invista em'
+OK    sem termo proibido 'fique rico'
+OK    sem termo proibido 'sem risco'
+OK    sem termo proibido 'lucro certo'
+OK    fontes registradas
+OK    termina com a assinatura
+OK    gancho: primeira frase com até 16 palavras (14)
+OK    gancho: cena 1 mostra número, comparação ou conta
+OK    gancho: sem saudação nem introdução
+OK    gancho: cena 2 começa até 8 s (6.6 s)
+OK    duração 82.6 s > 61 s (TikTok Creator Rewards)
+OK    duração 82.6 s < 3 min (Shorts)
+APROVADO
+
+$ python3 pipeline/leitura.py episodios/JQE-S054
+APROVADO (leitura)
+
+$ python3 pipeline/render.py episodios/JQE-S054
+master: -14.0 LUFS; pico -1.5 dBFS
+ok /home/claude/juro-que-explico/episodios/JQE-S054/JQE-S054.mp4
+
+$ python3 pipeline/capa_ig.py episodios/JQE-S054
+ok episodios/JQE-S054/JQE-S054_ig.mp4 thumbnailOffset 82500
+
+ffprobe duracao=82.0s tamanho=26.5MB tempo_de_producao=8.1min

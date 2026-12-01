@@ -1,0 +1,56 @@
+{
+ "loop": false,
+ "voz": "pm_alex+pm_santa:0.6",
+ "velocidade": 0.94,
+ "total": 82.965,
+ "cenas": [
+  {
+   "id": "hook",
+   "inicio": 0.1,
+   "dur": 6.552,
+   "texto": "Ação de cem reais paga cinco reais de dividendo e vai para noventa e cinco reais. Você ganhou?"
+  },
+  {
+   "id": "leo",
+   "inicio": 7.102,
+   "dur": 15.069,
+   "texto": "Pensa no Léo. Ele tem vinte ações de cem reais: dois mil reais. Dividendo é a parte do lucro que a empresa paga a quem tem ação, aqui cinco reais por ação. No dia seguinte, o preço costuma cair mais ou menos esse tanto."
+  },
+  {
+   "id": "conta",
+   "inicio": 22.621,
+   "dur": 12.723,
+   "texto": "Só que a conta fecha. vinte ações a noventa e cinco reais valem mil e novecentos reais. Mais os cem reais de dividendo que caíram na conta, dá dois mil reais. O mesmo valor de antes."
+  },
+  {
+   "id": "fluxo",
+   "inicio": 35.794,
+   "dur": 12.784,
+   "texto": "Isso acontece porque o dinheiro do dividendo sai do caixa da empresa. Ela fica um pouco menor, e o preço se ajusta pra baixo, mais ou menos no tamanho do dividendo. Não é regra exata: o mercado oscila."
+  },
+  {
+   "id": "moral",
+   "inicio": 49.028,
+   "dur": 13.448,
+   "texto": "Então dividendo não é dinheiro de graça. É parte do valor da empresa chegando ao seu bolso. Não é ruim: é um jeito de receber parte do lucro. Mas o que importa é a empresa lucrar pra continuar pagando."
+  },
+  {
+   "id": "lista",
+   "inicio": 62.926,
+   "dur": 11.272,
+   "texto": "Quando for olhar uma empresa que paga dividendo, pergunta: ela lucra de verdade? Ela paga com folga? E o preço mais o dividendo, juntos, estão subindo com o tempo?"
+  },
+  {
+   "id": "cta",
+   "inicio": 74.648,
+   "dur": 6.095,
+   "texto": "Ação de cem reais, dividendo de cinco reais: ganhou ou só mudou de lugar? Conta aqui."
+  },
+  {
+   "id": "assinatura",
+   "inicio": 81.193,
+   "dur": 1.323,
+   "texto": "Juro que explico."
+  }
+ ]
+}

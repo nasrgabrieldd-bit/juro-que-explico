@@ -44,6 +44,8 @@ A rotina diária pega a primeira pauta da fila, produz, move para "Publicadas" c
 | JQE-S050 | Regra do 114 e do 144: quando o dinheiro triplica | 29/11/2026 16:00 |
 | JQE-S051 | Duas dívidas e um dinheiro extra: qual pagar primeiro? (loop) | 30/11/2026 12:00 |
 | JQE-S052 | R$ 10 mil em 2 anos: guardar mais ou render mais? | 30/11/2026 16:00 |
+| JQE-S053 | Rotativo do cartão: R$ 1.000 podem virar R$ 2.000 (teto da lei) | 02/12/2026 12:00 (produção de segurança de 01/12) |
+| JQE-S054 | Ação paga dividendo e cai: você ganhou ou não? | 02/12/2026 16:00 (produção de segurança de 01/12) |
 
 Substituídos (12/11/2026, pedido do fundador: refazer com voz nova, margem de segurança, gancho de curiosidade e capa): JQE-S004 a S016 e JQE-L001-P1..P3 não vão ao ar; os temas foram refeitos como S017–S032. O vídeo longo JQE-L001 (YouTube BWivb-y51zk) aparece como excluído no canal desde 12/11; não foi reenviado até o fundador confirmar o que houve.
 
@@ -53,6 +55,8 @@ Aviso de lote enviado em 13/11 para o estoque até 20/11 (S019 a S032 agendados 
 
 Aviso de lote enviado em 24/11 para o estoque até 30/11 (S036–S052 agendados ou em agenda_pendente.json; 6 dias). Fila restante com poucas pautas inéditas (itens 1, 3, 8, 14, 15, 16–18, 22, 23): acrescentar ideias novas ao montar o lote.
 
+Estoque zerou em 01/12/2026: o Buffer ficou sem posts agendados e agenda_pendente.json vazia depois do S052 (30/11 16:00); nada saiu em 01/12 às 12:00 e 16:00. A produção de segurança fez S053 e S054 para 02/12 12:00 e 16:00 (rotina das 16:19 de 01/12). O lote de 30 precisa ser pedido pelo fundador ("pode produzir").
+
 Buffer, 24/11 12:00: o post de YouTube do JQE-S039 ficou com status error ("daily posting limit for this channel has been reached"); Instagram e TikTok saíram. Não foi reagendado (conferir no canal antes, para não duplicar).
 
 ## Fila (evergreen, baixo risco) — prioridade: investir, juros compostos e dividendos (pedido do fundador, 09/11)
@@ -61,7 +65,7 @@ Buffer, 24/11 12:00: o post de YouTube do JQE-S039 ficou com status error ("dail
 Registre no roteiro `tipo_gancho` e `formato_narrativo` indicados entre parênteses.
 1. Assimetria das perdas: cair 50% exige subir 100% — gancho: "Se seu investimento cai 50%, ele precisa subir 100% para voltar." (contradição; formula + barras)
 2. Quanto investir por mês para chegar a R$ 1 milhão — gancho: "Quanto por mês vira R$ 1 milhão em 25 anos?" (pergunta com número; linhas) ✔ produzida: JQE-S033
-3. Juros do cartão: rotativo × parcelamento da fatura (teto de 100% da Lei 14.690/2023, conferir no Planalto; taxas hipotéticas) — gancho: "No rotativo, R$ 1.000 de dívida podem virar R$ 2.000." (custo escondido; versus)
+3. Juros do cartão: rotativo × parcelamento da fatura (teto de 100% da Lei 14.690/2023, conferir no Planalto; taxas hipotéticas) — gancho: "No rotativo, R$ 1.000 de dívida podem virar R$ 2.000." (custo escondido; versus) ✔ produzida: JQE-S053 (01/12; art. 28, § 1º da Lei 14.690/2023 conferido no Planalto em 01/12/2026)
 4. Regra dos 114 e dos 144: triplicar e quadruplicar o dinheiro (série "conta de cabeça", parte 2 do S002) — gancho: "Divida 114 pela taxa e descubra quando seu dinheiro triplica." (pergunta com número; lista) ✔ produzida: JQE-S050
 5. Preço × valor: por que ação "barata" não é pechincha (exemplo hipotético com P/L, sem citar ativo) — gancho: "Uma ação de R$ 2 pode ser mais cara que uma de R$ 50." (contradição; versus) ✔ produzida: JQE-S036
 6. Aporte mensal × aporte anual — gancho: "Investir R$ 6 mil uma vez por ano ou R$ 500 todo mês: qual rende mais?" (escolha; barras) ✔ produzida: JQE-S038
@@ -77,12 +81,13 @@ Registre no roteiro `tipo_gancho` e `formato_narrativo` indicados entre parênte
 
 ### Depois do ciclo
 16. Por que os primeiros aportes valem mais: quanto cada R$ 1 aportado no ano 1 vira no ano 30 (parecido com o L001-P2: só com ângulo novo)
-17. Cheque especial: quanto custa ficar 10 dias no vermelho (taxa hipotética; conferir o teto vigente no Banco Central) — ideia nova 10/11
+17. Cheque especial: quanto custa ficar 10 dias no vermelho (taxa hipotética; conferir o teto vigente no Banco Central) — ideia nova 10/11. Fonte já conferida em 01/12/2026: teto de 8% ao mês, Resolução CMN 4.765/2019, art. 3º (normativos.bcb.gov.br/Lists/Normativos/Attachments/50875/Res_4765_v2_P.pdf); reconferir se o lote sair depois de janeiro
 18. Poupança × inflação: quando o rendimento real fica negativo (regra da poupança conferida no Banco Central) — ideia nova 10/11
 19. Quanto investir para os dividendos pagarem uma conta de luz de R$ 200 por mês — ideia nova 10/11
 20. Mito ou verdade: "investir pouco não vale a pena" (formato quiz, 3 afirmações) — ideia nova 10/11
 21. Carro de R$ 80 mil: depreciação + custo de oportunidade em 5 anos (valores ilustrativos) — ideia nova 10/11
 22. Compra de US$ 100 no exterior: quanto IOF e spread somam (IOF vigente conferido na Receita) — ideia nova 10/11
 23. [LONGO] JQE-L003 — Dívidas: como os juros trabalham contra você (cartão, cheque especial, empréstimo, CET), com cortes P1/P2/P3 — ideia nova 10/11
+24. Dividendo e preço da ação: a ação cai no tamanho do dividendo, o valor total é o mesmo (exemplo ilustrativo) — gancho: "Ação de R$ 100 paga R$ 5 de dividendo e vai para R$ 95. Você ganhou?" (pergunta com número; explicador) ✔ produzida: JQE-S054 — ideia nova 01/12
 
 Regras para histórias de investidores (Barsi e outros): todo fato com fonte (link e data) em `numeros_fonte`/`fontes`; nada de citação literal sem fonte; deixar claro que é história, não recomendação; não citar patrimônio ou carteira sem fonte recente.

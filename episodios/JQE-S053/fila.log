@@ -1,0 +1,99 @@
+$ python3 pipeline/checa.py episodios/JQE-S053
+OK    expressão segura: teto_total
+      teto_total = 2000.0000
+OK    expressão segura: juros_max
+      juros_max = 1000.0000
+OK    expressão segura: sem6
+      sem6 = 2194.9726
+OK    expressão segura: sem8
+      sem8 = 2852.5864
+OK    expressão segura: mes_teto
+      mes_teto = 5.2901
+OK    expressão segura: pm
+      pm = 203.3626
+OK    expressão segura: total_parc
+      total_parc = 1220.1758
+OK    expressão segura: juros_parc
+      juros_parc = 220.1758
+OK    expressão segura: juros_rot6
+      juros_rot6 = 1000.0000
+OK    fonte com URL e data: Teto: juros e encargos do rotativo e do parcelamento da fatura não podem exceder o valor original da dívida (100%)
+OK    todo número tem cálculo ou fonte
+OK    sem termo proibido 'garantido'
+OK    sem termo proibido 'garantia de lucro'
+OK    sem termo proibido 'recomendo comprar'
+OK    sem termo proibido 'compre agora'
+OK    sem termo proibido 'venda agora'
+OK    sem termo proibido 'invista em'
+OK    sem termo proibido 'fique rico'
+OK    sem termo proibido 'sem risco'
+OK    sem termo proibido 'lucro certo'
+OK    fontes registradas
+OK    termina com a assinatura
+OK    gancho: primeira frase com até 16 palavras (11)
+OK    gancho: cena 1 mostra número, comparação ou conta
+OK    gancho: sem saudação nem introdução
+APROVADO
+
+$ python3 pipeline/narracao.py episodios/JQE-S053/roteiro.json episodios/JQE-S053
+hook 5.7 s
+linhas 17.11 s
+teto 11.93 s
+barras 13.87 s
+ressalva 13.13 s
+lista 8.13 s
+cta 5.45 s
+assinatura 1.32 s
+total 80.35 s
+
+$ python3 pipeline/checa.py episodios/JQE-S053
+OK    expressão segura: teto_total
+      teto_total = 2000.0000
+OK    expressão segura: juros_max
+      juros_max = 1000.0000
+OK    expressão segura: sem6
+      sem6 = 2194.9726
+OK    expressão segura: sem8
+      sem8 = 2852.5864
+OK    expressão segura: mes_teto
+      mes_teto = 5.2901
+OK    expressão segura: pm
+      pm = 203.3626
+OK    expressão segura: total_parc
+      total_parc = 1220.1758
+OK    expressão segura: juros_parc
+      juros_parc = 220.1758
+OK    expressão segura: juros_rot6
+      juros_rot6 = 1000.0000
+OK    fonte com URL e data: Teto: juros e encargos do rotativo e do parcelamento da fatura não podem exceder o valor original da dívida (100%)
+OK    todo número tem cálculo ou fonte
+OK    sem termo proibido 'garantido'
+OK    sem termo proibido 'garantia de lucro'
+OK    sem termo proibido 'recomendo comprar'
+OK    sem termo proibido 'compre agora'
+OK    sem termo proibido 'venda agora'
+OK    sem termo proibido 'invista em'
+OK    sem termo proibido 'fique rico'
+OK    sem termo proibido 'sem risco'
+OK    sem termo proibido 'lucro certo'
+OK    fontes registradas
+OK    termina com a assinatura
+OK    gancho: primeira frase com até 16 palavras (11)
+OK    gancho: cena 1 mostra número, comparação ou conta
+OK    gancho: sem saudação nem introdução
+OK    gancho: cena 2 começa até 8 s (6.2 s)
+OK    duração 81.5 s > 61 s (TikTok Creator Rewards)
+OK    duração 81.5 s < 3 min (Shorts)
+APROVADO
+
+$ python3 pipeline/leitura.py episodios/JQE-S053
+APROVADO (leitura)
+
+$ python3 pipeline/render.py episodios/JQE-S053
+master: -14.0 LUFS; pico -1.5 dBFS
+ok /home/claude/juro-que-explico/episodios/JQE-S053/JQE-S053.mp4
+
+$ python3 pipeline/capa_ig.py episodios/JQE-S053
+ok episodios/JQE-S053/JQE-S053_ig.mp4 thumbnailOffset 81500
+
+ffprobe duracao=81.0s tamanho=27.1MB tempo_de_producao=8.2min

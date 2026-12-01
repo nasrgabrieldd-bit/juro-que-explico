@@ -1,0 +1,288 @@
+{
+ "id": "JQE-S053",
+ "titulo": "Rotativo do cartão: R$ 1.000 podem virar R$ 2.000",
+ "formato": "vertical 9:16",
+ "pilar": "Dívidas",
+ "tipo": "evergreen",
+ "risco": "baixo — lei conferida no Planalto; taxas hipotéticas",
+ "tipo_gancho": "custo escondido",
+ "formato_narrativo": "explicador + comparação",
+ "nota_tela": "Taxas hipotéticas · Fonte: Lei 14.690/2023 (Planalto)",
+ "parametros": {
+  "divida": 1000,
+  "limite": 1.0,
+  "taxa": 0.14,
+  "ptaxa": 0.06,
+  "nparc": 6
+ },
+ "calculos": {
+  "teto_total": "divida * (1 + limite)",
+  "juros_max": "divida * limite",
+  "sem6": "divida * (1 + taxa) ** 6",
+  "sem8": "divida * (1 + taxa) ** 8",
+  "mes_teto": "log(1 + limite) / log(1 + taxa)",
+  "pm": "divida * ptaxa / (1 - (1 + ptaxa) ** (0 - nparc))",
+  "total_parc": "pm * nparc",
+  "juros_parc": "total_parc - divida",
+  "juros_rot6": "min(divida * ((1 + taxa) ** 6 - 1), divida * limite)"
+ },
+ "numeros_livres": [
+  5,
+  6,
+  8,
+  14.69,
+  14690,
+  2023,
+  2026,
+  28,
+  1
+ ],
+ "numeros_fonte": [
+  {
+   "descricao": "Teto: juros e encargos do rotativo e do parcelamento da fatura não podem exceder o valor original da dívida (100%)",
+   "valor": 100,
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14690.htm",
+   "data_referencia": "2026-12-01"
+  }
+ ],
+ "fontes": [
+  "Lei 14.690/2023, art. 28, § 1º (Planalto), consultada em 01/12/2026: o total cobrado de juros e encargos não pode exceder o valor original da dívida",
+  "Cálculo próprio: dívida × (1 + taxa)^meses; parcela = valor × i ÷ (1 − (1 + i)^−n). Taxas de 14% e 6% ao mês hipotéticas"
+ ],
+ "capa": {
+  "linha1": "Rotativo do cartão:",
+  "linha2": "a dívida tem",
+  "destaque": "um teto"
+ },
+ "ganchos_alternativos": [
+  "No rotativo, R$ 1.000 de dívida podem virar R$ 2.000. E a conta para aí.",
+  "Rotativo do cartão: existe um limite para os juros?",
+  "Quanto o rotativo pode cobrar de juros, no máximo?"
+ ],
+ "cenas": [
+  {
+   "id": "hook",
+   "tipo": "numero_grande",
+   "tts": "No rotativo, mil reais de dívida podem virar dois mil reais. E a conta para aí.",
+   "leg": "No rotativo, R$ 1.000 de dívida podem virar R$ 2.000. E a conta para aí.",
+   "dados": {
+    "valor": "R$ 2.000",
+    "linhas": [
+     "R$ 1.000 no rotativo",
+     "podem virar isto"
+    ]
+   }
+  },
+  {
+   "id": "linhas",
+   "tipo": "linhas",
+   "tts": "Exemplo hipotético. O rotativo é a dívida que sobra quando você paga só parte da fatura. Com juros de catorze por cento ao mês, mil reais viram dois mil e cento e noventa e cinco reais em seis meses, e dois mil e oitocentos e cinquenta e três reais em oito.",
+   "leg": "Exemplo hipotético. O rotativo é a dívida que sobra quando você paga só parte da fatura. Com juros de 14% ao mês, R$ 1.000 viram R$ 2.195 em seis meses, e R$ 2.853 em oito.",
+   "dados": {
+    "titulo": "R$ 1.000 no rotativo",
+    "x_rotulo": "meses",
+    "x_ticks": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ],
+    "ymax": 3000,
+    "ymin": 0,
+    "y_passo": 1000,
+    "y_fmt": "brl",
+    "series": [
+     {
+      "nome": "sem limite",
+      "pontos": [
+       [
+        0,
+        1000
+       ],
+       [
+        1,
+        1140
+       ],
+       [
+        2,
+        1300
+       ],
+       [
+        3,
+        1482
+       ],
+       [
+        4,
+        1689
+       ],
+       [
+        5,
+        1925
+       ],
+       [
+        6,
+        2195
+       ],
+       [
+        7,
+        2502
+       ],
+       [
+        8,
+        2853
+       ]
+      ],
+      "velocidade": 0.8,
+      "inicio": 0.2,
+      "rotulo_final": "R$ 2.853"
+     },
+     {
+      "nome": "com o teto da lei",
+      "destaque": true,
+      "pontos": [
+       [
+        0,
+        1000
+       ],
+       [
+        1,
+        1140
+       ],
+       [
+        2,
+        1300
+       ],
+       [
+        3,
+        1482
+       ],
+       [
+        4,
+        1689
+       ],
+       [
+        5,
+        1925
+       ],
+       [
+        6,
+        2000
+       ],
+       [
+        7,
+        2000
+       ],
+       [
+        8,
+        2000
+       ]
+      ],
+      "velocidade": 0.8,
+      "inicio": 0.4,
+      "rotulo_final": "R$ 2.000"
+     }
+    ]
+   }
+  },
+  {
+   "id": "teto",
+   "tipo": "formula",
+   "tts": "Por isso a lei criou um teto: juros e encargos não passam do valor original da dívida. Quem deve mil reais paga, no máximo, mil reais de juros. A dívida chega a dois mil reais, e para.",
+   "leg": "Por isso a lei criou um teto: juros e encargos não passam do valor original da dívida. Quem deve R$ 1.000 paga, no máximo, R$ 1.000 de juros. A dívida chega a R$ 2.000, e para.",
+   "dados": {
+    "titulo": "Teto da lei",
+    "linha1": "R$ 1.000 + R$ 1.000",
+    "resultado": "R$ 2.000",
+    "nota": "Fonte: Lei 14.690/2023 (Planalto)"
+   }
+  },
+  {
+   "id": "barras",
+   "tipo": "barras",
+   "tts": "Agora, parcelar a fatura. Com juros hipotéticos de seis por cento ao mês, parcelar mil reais em seis vezes custa duzentos e vinte reais de juros. O rotativo, em seis meses, já bateria no teto: mil reais.",
+   "leg": "Agora, parcelar a fatura. Com juros hipotéticos de 6% ao mês, parcelar R$ 1.000 em seis vezes custa R$ 220 de juros. O rotativo, em seis meses, já bateria no teto: R$ 1.000.",
+   "dados": {
+    "titulo": [
+     "Juros em 6 meses,",
+     "sobre R$ 1.000"
+    ],
+    "itens": [
+     {
+      "rotulo": "rotativo",
+      "valor": 1000.0,
+      "texto": "R$ 1.000",
+      "destaque": true
+     },
+     {
+      "rotulo": "parcelado",
+      "valor": 220.17577084937193,
+      "texto": "R$ 220"
+     }
+    ],
+    "nota": "rotativo 14% ao mês (no teto), parcelado 6% ao mês: taxas hipotéticas"
+   }
+  },
+  {
+   "id": "ressalva",
+   "tipo": "titulo",
+   "tts": "Só que teto não é desconto. Dobrar a dívida continua sendo um péssimo negócio. Se aconteceu com você, acontece com muita gente. O melhor é pagar a fatura inteira e, se não der, comparar as taxas.",
+   "leg": "Só que teto não é desconto. Dobrar a dívida continua sendo um péssimo negócio. Se aconteceu com você, acontece com muita gente. O melhor é pagar a fatura inteira e, se não der, comparar as taxas.",
+   "dados": {
+    "titulo": [
+     "Teto não é",
+     "desconto"
+    ],
+    "subtitulo": "o limite evita o pior, mas não deixa barato"
+   }
+  },
+  {
+   "id": "lista",
+   "tipo": "lista",
+   "tts": "Antes de decidir, olha três coisas: a taxa por mês, o total que você vai pagar no fim e se dá pra pagar mais que o mínimo da fatura.",
+   "leg": "Antes de decidir, olha três coisas: a taxa por mês, o total que você vai pagar no fim e se dá pra pagar mais que o mínimo da fatura.",
+   "dados": {
+    "titulo": [
+     "Antes de decidir,",
+     "olha três coisas"
+    ],
+    "itens": [
+     "taxa por mês",
+     "total pago no fim",
+     "dá pra pagar mais que o mínimo?"
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "tipo": "cta",
+   "tts": "mil reais virando dois mil reais: você já viu isso numa fatura? Conta aqui.",
+   "leg": "R$ 1.000 virando R$ 2.000: você já viu isso numa fatura? Conta aqui.",
+   "dados": {
+    "linhas": [
+     "Mil virando dois mil:",
+     "você já viu isso?"
+    ],
+    "botao": "Comenta aqui embaixo"
+   }
+  },
+  {
+   "id": "assinatura",
+   "tipo": "assinatura",
+   "tts": "Juro que explico.",
+   "leg": "Juro que explico."
+  }
+ ],
+ "posts": {
+  "youtube": {
+   "titulo": "Rotativo do cartão: R$ 1.000 podem virar R$ 2.000",
+   "texto": "No rotativo, R$ 1.000 de dívida podem virar R$ 2.000. E a conta para aí.\n\nA lei limita juros e encargos ao valor original da dívida: R$ 1.000 de dívida, no máximo R$ 1.000 de juros\nExemplo com juros hipotéticos de 14% ao mês: sem limite, R$ 2.853 em 8 meses\nParcelar em 6 vezes a 6% ao mês (hipotético): R$ 220 de juros\nTeto não é desconto: compare as taxas e o total pago\n\nFonte: Lei 14.690/2023, art. 28 (Planalto), consultada em 01/12/2026. Taxas hipotéticas, só para ilustrar. Não é recomendação.\n\nConteúdo educativo, não é recomendação financeira.\nNarração gerada por inteligência artificial.\n\n#educacaofinanceira #cartaodecredito #dividas #dinheiro #shorts"
+  },
+  "instagram": {
+   "texto": "No rotativo, R$ 1.000 de dívida podem virar R$ 2.000. E a conta para aí.\n\n• A lei limita juros e encargos ao valor original da dívida: R$ 1.000 de dívida, no máximo R$ 1.000 de juros\n• Exemplo com juros hipotéticos de 14% ao mês: sem limite, R$ 2.853 em 8 meses\n• Parcelar em 6 vezes a 6% ao mês (hipotético): R$ 220 de juros\n• Teto não é desconto: compare as taxas e o total pago\n\nVocê já fez essa conta na sua fatura? 👇\n\nFonte: Lei 14.690/2023, art. 28 (Planalto), consultada em 01/12/2026. Taxas hipotéticas, só para ilustrar. Não é recomendação.\n\nNarração gerada por IA.\n\n#educacaofinanceira #cartaodecredito #dividas #dinheiro #financaspessoais"
+  },
+  "tiktok": {
+   "texto": "No rotativo, R$ 1.000 de dívida podem virar R$ 2.000. A lei põe um teto: veja a conta. Fonte: Lei 14.690/2023, art. 28 (Planalto), consultada em 01/12/2026. Taxas hipotéticas, só para ilustrar. Não é recomendação. Narração por IA. #educacaofinanceira #cartaodecredito #dividas #dinheiro"
+  }
+ }
+}

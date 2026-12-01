@@ -1,0 +1,172 @@
+{
+ "id": "JQE-S054",
+ "titulo": "Ação paga dividendo e cai: você ganhou ou não?",
+ "formato": "vertical 9:16",
+ "pilar": "Dividendos",
+ "tipo": "evergreen",
+ "risco": "baixo — conta ilustrativa, sem ativo citado",
+ "tipo_gancho": "pergunta com número",
+ "formato_narrativo": "explicador + personagem",
+ "nota_tela": "Exemplo ilustrativo · valores hipotéticos, sem impostos",
+ "parametros": {
+  "n": 20,
+  "preco": 100,
+  "div": 5
+ },
+ "calculos": {
+  "antes": "n * preco",
+  "preco_ex": "preco - div",
+  "depois_acao": "n * preco_ex",
+  "dinheiro": "n * div",
+  "total_depois": "depois_acao + dinheiro"
+ },
+ "numeros_livres": [],
+ "numeros_fonte": [],
+ "fontes": [
+  "Cálculo próprio: valor total = ações × preço depois do dividendo + dividendos recebidos",
+  "Exemplo ilustrativo; o ajuste real do preço varia com o mercado"
+ ],
+ "capa": {
+  "linha1": "Dividendo pago,",
+  "linha2": "preço cai:",
+  "destaque": "ganhou ou não?"
+ },
+ "ganchos_alternativos": [
+  "Ação de R$ 100 paga R$ 5 de dividendo e vai para R$ 95. Você ganhou?",
+  "Por que o preço da ação cai depois do dividendo?",
+  "Dividendo é dinheiro de graça?"
+ ],
+ "cenas": [
+  {
+   "id": "hook",
+   "tipo": "versus",
+   "tts": "Ação de cem reais paga cinco reais de dividendo e vai para noventa e cinco reais. Você ganhou?",
+   "leg": "Ação de R$ 100 paga R$ 5 de dividendo e vai para R$ 95. Você ganhou?",
+   "dados": {
+    "a": "R$ 100",
+    "b": "R$ 95",
+    "rotulo_a": "antes do dividendo",
+    "rotulo_b": "depois",
+    "centro": "+ R$ 5 no bolso"
+   }
+  },
+  {
+   "id": "leo",
+   "tipo": "personagem_queda",
+   "tts": "Pensa no Léo. Ele tem vinte ações de cem reais: dois mil reais. Dividendo é a parte do lucro que a empresa paga a quem tem ação, aqui cinco reais por ação. No dia seguinte, o preço costuma cair mais ou menos esse tanto.",
+   "leg": "Pensa no Léo. Ele tem 20 ações de R$ 100: R$ 2.000. Dividendo é a parte do lucro que a empresa paga a quem tem ação, aqui R$ 5 por ação. No dia seguinte, o preço costuma cair mais ou menos esse tanto.",
+   "dados": {
+    "antes": 100,
+    "depois": 95,
+    "fala_antes": "Minha ação: R$ 100",
+    "fala_depois": "Caiu R$ 5...",
+    "badge": "−R$ 5"
+   }
+  },
+  {
+   "id": "conta",
+   "tipo": "formula",
+   "tts": "Só que a conta fecha. vinte ações a noventa e cinco reais valem mil e novecentos reais. Mais os cem reais de dividendo que caíram na conta, dá dois mil reais. O mesmo valor de antes.",
+   "leg": "Só que a conta fecha. 20 ações a R$ 95 valem R$ 1.900. Mais os R$ 100 de dividendo que caíram na conta, dá R$ 2.000. O mesmo valor de antes.",
+   "dados": {
+    "titulo": "Depois do dividendo",
+    "linha1": "R$ 1.900 + R$ 100",
+    "resultado": "R$ 2.000",
+    "nota": "igual ao valor de antes"
+   }
+  },
+  {
+   "id": "fluxo",
+   "tipo": "fluxo_setas",
+   "tts": "Isso acontece porque o dinheiro do dividendo sai do caixa da empresa. Ela fica um pouco menor, e o preço se ajusta pra baixo, mais ou menos no tamanho do dividendo. Não é regra exata: o mercado oscila.",
+   "leg": "Isso acontece porque o dinheiro do dividendo sai do caixa da empresa. Ela fica um pouco menor, e o preço se ajusta pra baixo, mais ou menos no tamanho do dividendo. Não é regra exata: o mercado oscila.",
+   "dados": {
+    "caixas": [
+     {
+      "texto": "dividendo sai do caixa",
+      "tom": "neutro"
+     },
+     {
+      "texto": "empresa fica menor",
+      "tom": "cinza"
+     },
+     {
+      "texto": "preço se ajusta",
+      "tom": "ok"
+     }
+    ],
+    "setas": [
+     {
+      "rotulo": "R$ 5 por ação",
+      "tom": "neutro"
+     },
+     {
+      "rotulo": "preço cai uns R$ 5",
+      "tom": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "id": "moral",
+   "tipo": "titulo",
+   "tts": "Então dividendo não é dinheiro de graça. É parte do valor da empresa chegando ao seu bolso. Não é ruim: é um jeito de receber parte do lucro. Mas o que importa é a empresa lucrar pra continuar pagando.",
+   "leg": "Então dividendo não é dinheiro de graça. É parte do valor da empresa chegando ao seu bolso. Não é ruim: é um jeito de receber parte do lucro. Mas o que importa é a empresa lucrar pra continuar pagando.",
+   "dados": {
+    "titulo": [
+     "Dividendo não é",
+     "dinheiro de graça"
+    ],
+    "subtitulo": "o preço se ajusta, o valor total é o mesmo"
+   }
+  },
+  {
+   "id": "lista",
+   "tipo": "lista",
+   "tts": "Quando for olhar uma empresa que paga dividendo, pergunta: ela lucra de verdade? Ela paga com folga? E o preço mais o dividendo, juntos, estão subindo com o tempo?",
+   "leg": "Quando for olhar uma empresa que paga dividendo, pergunta: ela lucra de verdade? Ela paga com folga? E o preço mais o dividendo, juntos, estão subindo com o tempo?",
+   "dados": {
+    "titulo": [
+     "Antes de se animar",
+     "com dividendo"
+    ],
+    "itens": [
+     "ela lucra de verdade?",
+     "paga com folga?",
+     "preço + dividendo, juntos"
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "tipo": "cta",
+   "tts": "Ação de cem reais, dividendo de cinco reais: ganhou ou só mudou de lugar? Conta aqui.",
+   "leg": "Ação de R$ 100, dividendo de R$ 5: ganhou ou só mudou de lugar? Conta aqui.",
+   "dados": {
+    "linhas": [
+     "Ganhou ou só",
+     "mudou de lugar?"
+    ],
+    "botao": "Comenta aqui embaixo"
+   }
+  },
+  {
+   "id": "assinatura",
+   "tipo": "assinatura",
+   "tts": "Juro que explico.",
+   "leg": "Juro que explico."
+  }
+ ],
+ "posts": {
+  "youtube": {
+   "titulo": "Ação paga dividendo e cai: você ganhou ou não?",
+   "texto": "Ação de R$ 100 paga R$ 5 de dividendo e vai para R$ 95. Você ganhou?\n\n20 ações de R$ 100 = R$ 2.000\nDepois do dividendo de R$ 5: R$ 1.900 em ações + R$ 100 no bolso\nTotal: R$ 2.000, o mesmo de antes\nDividendo é parte do valor da empresa, não dinheiro extra\n\nExemplo ilustrativo, valores hipotéticos, sem impostos. Não é recomendação.\n\nConteúdo educativo, não é recomendação financeira.\nNarração gerada por inteligência artificial.\n\n#educacaofinanceira #dividendos #investimentos #dinheiro #shorts"
+  },
+  "instagram": {
+   "texto": "Ação de R$ 100 paga R$ 5 de dividendo e vai para R$ 95. Você ganhou?\n\n• 20 ações de R$ 100 = R$ 2.000\n• Depois do dividendo de R$ 5: R$ 1.900 em ações + R$ 100 no bolso\n• Total: R$ 2.000, o mesmo de antes\n• Dividendo é parte do valor da empresa, não dinheiro extra\n\nVocê já viu o preço da ação cair depois do dividendo? 👇\n\nExemplo ilustrativo, valores hipotéticos, sem impostos. Não é recomendação.\n\nNarração gerada por IA.\n\n#educacaofinanceira #dividendos #investimentos #dinheiro #financaspessoais"
+  },
+  "tiktok": {
+   "texto": "Ação de R$ 100 paga R$ 5 de dividendo e vai para R$ 95. Você ganhou? Exemplo ilustrativo, valores hipotéticos, sem impostos. Não é recomendação. Narração por IA. #educacaofinanceira #dividendos #investimentos #dinheiro"
+  }
+ }
+}

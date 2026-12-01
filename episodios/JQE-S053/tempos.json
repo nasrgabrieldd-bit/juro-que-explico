@@ -1,0 +1,56 @@
+{
+ "loop": false,
+ "voz": "pm_alex+pm_santa:0.6",
+ "velocidade": 0.94,
+ "total": 80.349,
+ "cenas": [
+  {
+   "id": "hook",
+   "inicio": 0.1,
+   "dur": 5.699,
+   "texto": "No rotativo, mil reais de dívida podem virar dois mil reais. E a conta para aí."
+  },
+  {
+   "id": "linhas",
+   "inicio": 6.249,
+   "dur": 17.115,
+   "texto": "Exemplo hipotético. O rotativo é a dívida que sobra quando você paga só parte da fatura. Com juros de catorze por cento ao mês, mil reais viram dois mil e cento e noventa e cinco reais em seis meses, e dois mil e oitocentos e cinquenta e três reais em oito."
+  },
+  {
+   "id": "teto",
+   "inicio": 23.813,
+   "dur": 11.931,
+   "texto": "Por isso a lei criou um teto: juros e encargos não passam do valor original da dívida. Quem deve mil reais paga, no máximo, mil reais de juros. A dívida chega a dois mil reais, e para."
+  },
+  {
+   "id": "barras",
+   "inicio": 36.194,
+   "dur": 13.872,
+   "texto": "Agora, parcelar a fatura. Com juros hipotéticos de seis por cento ao mês, parcelar mil reais em seis vezes custa duzentos e vinte reais de juros. O rotativo, em seis meses, já bateria no teto: mil reais."
+  },
+  {
+   "id": "ressalva",
+   "inicio": 50.516,
+   "dur": 13.128,
+   "texto": "Só que teto não é desconto. Dobrar a dívida continua sendo um péssimo negócio. Se aconteceu com você, acontece com muita gente. O melhor é pagar a fatura inteira e, se não der, comparar as taxas."
+  },
+  {
+   "id": "lista",
+   "inicio": 64.094,
+   "dur": 8.128,
+   "texto": "Antes de decidir, olha três coisas: a taxa por mês, o total que você vai pagar no fim e se dá pra pagar mais que o mínimo da fatura."
+  },
+  {
+   "id": "cta",
+   "inicio": 72.672,
+   "dur": 5.455,
+   "texto": "mil reais virando dois mil reais: você já viu isso numa fatura? Conta aqui."
+  },
+  {
+   "id": "assinatura",
+   "inicio": 78.577,
+   "dur": 1.323,
+   "texto": "Juro que explico."
+  }
+ ]
+}
