@@ -1,0 +1,62 @@
+{
+ "loop": false,
+ "voz": "pm_alex+pm_santa:0.6",
+ "velocidade": 0.94,
+ "total": 79.349,
+ "cenas": [
+  {
+   "id": "hook",
+   "inicio": 0.1,
+   "dur": 5.184,
+   "texto": "Como um menino que engraxava sapatos aos sete anos virou referência em dividendos?"
+  },
+  {
+   "id": "infancia",
+   "inicio": 5.734,
+   "dur": 10.072,
+   "texto": "É Luiz Barsi, nascido em São Paulo, em mil novecentos e trinta e nove. Perdeu o pai com um ano, morou num cortiço com a mãe e foi engraxar sapatos para ajudar."
+  },
+  {
+   "id": "corretora",
+   "inicio": 16.256,
+   "dur": 7.768,
+   "texto": "Aos quatorze anos, conseguiu emprego numa corretora de valores. Depois estudou contabilidade, economia e direito."
+  },
+  {
+   "id": "plano",
+   "inicio": 24.474,
+   "dur": 9.731,
+   "texto": "Em mil novecentos e setenta, escreveu um estudo: ações garantem o futuro. O plano era comprar mil ações de uma empresa por mês, até juntar cem mil."
+  },
+  {
+   "id": "linhas",
+   "inicio": 34.655,
+   "dur": 13.637,
+   "texto": "Dividendo é a parte do lucro paga a quem tem ação. Num exemplo hipotético, sem os números dele, com preço parado: só comprando, a meta leva cem meses. Usando o dividendo para comprar mais, oitenta e dois."
+  },
+  {
+   "id": "ciclo",
+   "inicio": 48.742,
+   "dur": 9.091,
+   "texto": "Era o que ele fazia: o dividendo voltava para comprar mais ações. Segundo o InfoMoney, em dez anos a renda já permitia parar de trabalhar."
+  },
+  {
+   "id": "ressalva",
+   "inicio": 58.283,
+   "dur": 11.957,
+   "texto": "Mas calma. Foi outra época, e é a história de uma pessoa. Colocar tudo numa empresa só é arriscado. Dividendo pode cair. E ninguém promete o mesmo resultado."
+  },
+  {
+   "id": "cta",
+   "inicio": 70.69,
+   "dur": 6.436,
+   "texto": "De engraxate aos sete anos aos dividendos: qual parte dessa história mais te marcou? Comenta."
+  },
+  {
+   "id": "assinatura",
+   "inicio": 77.576,
+   "dur": 1.323,
+   "texto": "Juro que explico."
+  }
+ ]
+}

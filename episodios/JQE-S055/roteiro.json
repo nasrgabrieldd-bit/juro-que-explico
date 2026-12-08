@@ -1,0 +1,260 @@
+{
+ "id": "JQE-S055",
+ "titulo": "Selic sobe 1 ponto: o que muda no seu bolso?",
+ "formato": "vertical 9:16",
+ "pilar": "Economia no bolso",
+ "tipo": "evergreen",
+ "risco": "baixo — conceito conferido no Banco Central; sem taxa atual nem previsão",
+ "tipo_gancho": "pergunta com número",
+ "formato_narrativo": "explicador + personagens",
+ "nota_tela": "Exemplo ilustrativo, sem impostos · Fonte: Banco Central",
+ "parametros": {
+  "valor": 10000,
+  "ponto": 0.01,
+  "v1": 1000,
+  "v3": 50000,
+  "dias": 45
+ },
+ "calculos": {
+  "ganho": "valor * ponto",
+  "ganho_mes": "ganho / 12",
+  "g1": "v1 * ponto",
+  "g3": "v3 * ponto"
+ },
+ "numeros_livres": [
+  2026
+ ],
+ "numeros_fonte": [
+  {
+   "descricao": "O Copom define a taxa básica de juros (Selic) a cada 45 dias",
+   "valor": 45,
+   "url": "https://www.bcb.gov.br/content/ri/relatorioinflacao/202606/rpm202606p.pdf",
+   "data_referencia": "2026-12-08"
+  }
+ ],
+ "fontes": [
+  "Banco Central, Relatório de Política Monetária (jun/2026), seção Copom: o Copom define, a cada 45 dias, a taxa básica de juros, a Selic",
+  "Banco Central, relatório do sistema Selic 2023: a Selic é a taxa básica de juros da economia, que influencia outras taxas",
+  "Cálculo próprio: ganho extra anual = valor × 1 ponto percentual, antes de impostos, para um investimento que acompanhe a Selic"
+ ],
+ "capa": {
+  "linha1": "ponto na Selic:",
+  "linha2": "o que muda",
+  "destaque": "no seu bolso?"
+ },
+ "ganchos_alternativos": [
+  "Se a Selic sobe 1 ponto, o que muda nos seus R$ 10 mil?",
+  "1 ponto a mais na Selic vale quantos reais por ano?",
+  "R$ 10 mil e 1 ponto de Selic: quanto dá por mês?"
+ ],
+ "cenas": [
+  {
+   "id": "hook",
+   "tipo": "numero_grande",
+   "tts": "Se a Selic sobe um ponto, o que muda nos seus dez mil reais?",
+   "leg": "Se a Selic sobe 1 ponto, o que muda nos seus R$ 10.000?",
+   "dados": {
+    "valor": "+1",
+    "linhas": [
+     "ponto na Selic.",
+     "E os seus R$ 10 mil?"
+    ]
+   }
+  },
+  {
+   "id": "fluxo",
+   "tipo": "fluxo_setas",
+   "tts": "Selic é a taxa básica de juros do país. Ela puxa outros juros: do dinheiro que você guarda ao que você pega emprestado.",
+   "leg": "Selic é a taxa básica de juros do país. Ela puxa outros juros: do dinheiro que você guarda ao que você pega emprestado.",
+   "dados": {
+    "caixas": [
+     {
+      "texto": "Selic",
+      "tom": "ok"
+     },
+     {
+      "texto": "outros juros",
+      "tom": "neutro"
+     },
+     {
+      "texto": "seu bolso",
+      "tom": "ok"
+     }
+    ],
+    "setas": [
+     {
+      "rotulo": "puxa",
+      "tom": "neutro"
+     },
+     {
+      "rotulo": "chega em",
+      "tom": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "id": "copom",
+   "tipo": "titulo",
+   "tts": "Quem decide é o Copom, um comitê do Banco Central, a cada quarenta e cinco dias.",
+   "leg": "Quem decide é o Copom, um comitê do Banco Central, a cada 45 dias.",
+   "dados": {
+    "titulo": [
+     "A cada 45 dias,",
+     "o Copom decide"
+    ],
+    "subtitulo": "Fonte: Banco Central, 2026"
+   }
+  },
+  {
+   "id": "conta",
+   "tipo": "formula",
+   "tts": "Agora a conta. Imagine dez mil reais num investimento que acompanha a Selic. Um ponto a mais, durante um ano inteiro, dá cem reais a mais. Isso antes do imposto.",
+   "leg": "Agora a conta. Imagine R$ 10.000 num investimento que acompanha a Selic. Um ponto a mais, durante um ano inteiro, dá R$ 100 a mais. Isso antes do imposto.",
+   "dados": {
+    "titulo": "1 ponto a mais",
+    "linha1": "R$ 10.000 × 1%",
+    "resultado": "R$ 100",
+    "nota": "a mais por ano, antes do imposto"
+   }
+  },
+  {
+   "id": "mes",
+   "tipo": "versus",
+   "tts": "Por mês, são uns oito reais. Não muda a vida de ninguém da noite pro dia.",
+   "leg": "Por mês, são uns R$ 8. Não muda a vida de ninguém da noite pro dia.",
+   "dados": {
+    "a": "R$ 100",
+    "b": "R$ 8",
+    "rotulo_a": "a mais por ano",
+    "rotulo_b": "mais ou menos, por mês",
+    "centro": "÷ 12"
+   }
+  },
+  {
+   "id": "tamanho",
+   "tipo": "linhas",
+   "tts": "E o tamanho do efeito depende de quanto você tem. Com mil reais, são dez reais por ano. Com cinquenta mil reais, são quinhentos reais.",
+   "leg": "E o tamanho do efeito depende de quanto você tem. Com R$ 1.000, são R$ 10 por ano. Com R$ 50.000, são R$ 500.",
+   "dados": {
+    "titulo": "Extra por ano, em reais",
+    "x_rotulo": "mil reais guardados",
+    "x_ticks": [
+     0,
+     10,
+     20,
+     30,
+     40,
+     50
+    ],
+    "ymax": 500,
+    "ymin": 0,
+    "y_passo": 100,
+    "y_fmt": "num",
+    "series": [
+     {
+      "nome": "1 ponto a mais",
+      "destaque": true,
+      "pontos": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        100
+       ],
+       [
+        20,
+        200
+       ],
+       [
+        30,
+        300
+       ],
+       [
+        40,
+        400
+       ],
+       [
+        50,
+        500
+       ]
+      ],
+      "velocidade": 0.8,
+      "inicio": 0.2,
+      "rotulo_final": "R$ 500"
+     }
+    ]
+   }
+  },
+  {
+   "id": "duo",
+   "tipo": "duo",
+   "tts": "Mas tem o outro lado. A Bia guardou, e ganha um pouco mais. O Léo deve. Se o juro da dívida dele subir o mesmo tanto, ele paga mais. Já parcela com taxa fixa, assinada antes, não muda.",
+   "leg": "Mas tem o outro lado. A Bia guardou, e ganha um pouco mais. O Léo deve. Se o juro da dívida dele subir o mesmo tanto, ele paga mais. Já parcela com taxa fixa, assinada antes, não muda.",
+   "dados": {
+    "leo": {
+     "fala": "Eu devo",
+     "rotulo": "paga mais juros",
+     "valor": 100,
+     "texto": "custa mais"
+    },
+    "bia": {
+     "fala": "Eu guardei",
+     "rotulo": "ganha mais juros",
+     "valor": 100,
+     "texto": "rende mais"
+    }
+   }
+  },
+  {
+   "id": "lista",
+   "tipo": "lista",
+   "tts": "Então, antes de comemorar ou reclamar, olhe três coisas: seu dinheiro acompanha a Selic? Sua dívida tem taxa fixa? E os preços, estão subindo quanto?",
+   "leg": "Então, antes de comemorar ou reclamar, olhe três coisas: seu dinheiro acompanha a Selic? Sua dívida tem taxa fixa? E os preços, estão subindo quanto?",
+   "dados": {
+    "titulo": [
+     "Antes de comemorar,",
+     "olhe três coisas"
+    ],
+    "itens": [
+     "seu dinheiro segue a Selic?",
+     "sua dívida tem taxa fixa?",
+     "os preços sobem quanto?"
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "tipo": "cta",
+   "tts": "Um ponto na Selic: nos seus dez mil reais ou na sua dívida, onde pesa mais? Comenta aqui.",
+   "leg": "Um ponto na Selic: nos seus R$ 10.000 ou na sua dívida, onde pesa mais? Comenta aqui.",
+   "dados": {
+    "linhas": [
+     "1 ponto na Selic:",
+     "onde pesa pra você?"
+    ],
+    "botao": "Comenta aqui embaixo"
+   }
+  },
+  {
+   "id": "assinatura",
+   "tipo": "assinatura",
+   "tts": "Juro que explico.",
+   "leg": "Juro que explico."
+  }
+ ],
+ "posts": {
+  "youtube": {
+   "titulo": "Se a Selic sobe 1 ponto, o que muda nos seus R$ 10 mil?",
+   "texto": "Se a Selic sobe 1 ponto, o que muda nos seus R$ 10 mil?\n\nR$ 10 mil que acompanham a Selic: R$ 100 a mais por ano, antes do imposto\nPor mês, mais ou menos R$ 8\nQuem deve com juro que sobe junto paga mais\nParcela com taxa fixa já assinada não muda\n\nFonte: Banco Central (Relatório de Política Monetária, jun/2026). Exemplo ilustrativo, sem impostos. Não é recomendação.\n\nConteúdo educativo, não é recomendação financeira.\nNarração gerada por inteligência artificial.\n\n#educacaofinanceira #selic #juros #dinheiro #shorts"
+  },
+  "instagram": {
+   "texto": "Se a Selic sobe 1 ponto, o que muda nos seus R$ 10 mil?\n\n• R$ 10 mil que acompanham a Selic: R$ 100 a mais por ano, antes do imposto\n• Por mês, mais ou menos R$ 8\n• Quem deve com juro que sobe junto paga mais\n• Parcela com taxa fixa já assinada não muda\n\n1 ponto na Selic pesa mais no que você guarda ou no que você deve? 👇\n\nFonte: Banco Central (Relatório de Política Monetária, jun/2026). Exemplo ilustrativo, sem impostos. Não é recomendação.\n\nNarração gerada por IA.\n\n#educacaofinanceira #selic #juros #dinheiro #financaspessoais"
+  },
+  "tiktok": {
+   "texto": "Se a Selic sobe 1 ponto, o que muda nos seus R$ 10 mil? Fonte: Banco Central (Relatório de Política Monetária, jun/2026). Exemplo ilustrativo, sem impostos. Não é recomendação. Narração por IA. #educacaofinanceira #selic #juros #dinheiro"
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "loop": false,
+ "voz": "pm_alex+pm_santa:0.6",
+ "velocidade": 0.94,
+ "total": 78.103,
+ "cenas": [
+  {
+   "id": "hook",
+   "inicio": 0.1,
+   "dur": 3.605,
+   "texto": "Se a Selic sobe um ponto, o que muda nos seus dez mil reais?"
+  },
+  {
+   "id": "fluxo",
+   "inicio": 4.155,
+   "dur": 7.981,
+   "texto": "Selic é a taxa básica de juros do país. Ela puxa outros juros: do dinheiro que você guarda ao que você pega emprestado."
+  },
+  {
+   "id": "copom",
+   "inicio": 12.587,
+   "dur": 5.077,
+   "texto": "Quem decide é o Copom, um comitê do Banco Central, a cada quarenta e cinco dias."
+  },
+  {
+   "id": "conta",
+   "inicio": 18.114,
+   "dur": 11.272,
+   "texto": "Agora a conta. Imagine dez mil reais num investimento que acompanha a Selic. Um ponto a mais, durante um ano inteiro, dá cem reais a mais. Isso antes do imposto."
+  },
+  {
+   "id": "mes",
+   "inicio": 29.836,
+   "dur": 4.952,
+   "texto": "Por mês, são uns oito reais. Não muda a vida de ninguém da noite pro dia."
+  },
+  {
+   "id": "tamanho",
+   "inicio": 35.238,
+   "dur": 8.944,
+   "texto": "E o tamanho do efeito depende de quanto você tem. Com mil reais, são dez reais por ano. Com cinquenta mil reais, são quinhentos reais."
+  },
+  {
+   "id": "duo",
+   "inicio": 44.632,
+   "dur": 13.152,
+   "texto": "Mas tem o outro lado. A Bia guardou, e ganha um pouco mais. O Léo deve. Se o juro da dívida dele subir o mesmo tanto, ele paga mais. Já parcela com taxa fixa, assinada antes, não muda."
+  },
+  {
+   "id": "lista",
+   "inicio": 58.234,
+   "dur": 10.803,
+   "texto": "Então, antes de comemorar ou reclamar, olhe três coisas: seu dinheiro acompanha a Selic? Sua dívida tem taxa fixa? E os preços, estão subindo quanto?"
+  },
+  {
+   "id": "cta",
+   "inicio": 69.487,
+   "dur": 6.393,
+   "texto": "Um ponto na Selic: nos seus dez mil reais ou na sua dívida, onde pesa mais? Comenta aqui."
+  },
+  {
+   "id": "assinatura",
+   "inicio": 76.33,
+   "dur": 1.323,
+   "texto": "Juro que explico."
+  }
+ ]
+}

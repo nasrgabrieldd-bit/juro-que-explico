@@ -2,11 +2,11 @@
  "lemo-opuscar": {
   "commit": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
   "data_do_commit": "2026-11-26",
-  "verificado_em": "2026-12-01"
+  "verificado_em": "2026-12-08"
  },
  "claude-video-watch": {
   "commit": "03ceb42f7fa2c4439aca01752118044baabffb8f",
   "data_do_commit": "2026-09-25",
-  "verificado_em": "2026-12-01"
+  "verificado_em": "2026-12-08"
  }
 }
